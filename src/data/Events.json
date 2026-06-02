@@ -1,0 +1,67 @@
+[
+  {
+    "title": "VIGASI Global Tech Summit 2025",
+    "category": "Conference",
+    "date": "Monday, June 15, 2025",
+    "place": "Singapore International Convention Centre",
+    "day": "15",
+    "month": "JUN",
+    "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678",
+    "description": "The flagship annual summit bringing together enterprise technology leaders, AI researchers, and financial experts."
+  },
+
+  {
+    "title": "AI & Finance Innovation Forum",
+    "category": "Forum",
+    "date": "Wednesday, July 22, 2026",
+    "place": "Dubai World Trade Centre, UAE",
+    "day": "22",
+    "month": "JUL",
+    "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+    "description": "Explore the intersection of artificial intelligence and enterprise finance with global innovators."
+  },
+
+  {
+    "title": "Medical Intelligence Conference",
+    "category": "Conference",
+    "date": "Monday, August 10, 2026",
+    "place": "London ExCel Centre, UK",
+    "day": "10",
+    "month": "AUG",
+    "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528",
+    "description": "A world-class conference on AI driven healthcare and future medical technologies."
+  },
+
+  {
+    "title": "Semiconductor & Hardware Workshop",
+    "category": "Workshop",
+    "date": "Saturday, September 5, 2026",
+    "place": "Tokyo Big Sight, Japan",
+    "day": "5",
+    "month": "SEP",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "description": "Hands-on technical workshop on next generation chip design and quantum computing."
+  },
+
+  {
+    "title": "VIGASI Enterprise Networking Gala",
+    "category": "Networking",
+    "date": "Sunday, October 18, 2026",
+    "place": "New York Marriott Marquis, USA",
+    "day": "18",
+    "month": "OCT",
+    "image": "https://images.unsplash.com/photo-1511578314322-379afb476865",
+    "description": "Exclusive networking event connecting investors, executives and innovators."
+  },
+
+  {
+    "title": "Cloud & DevOps Bootcamp",
+    "category": "Workshop",
+    "date": "Monday, November 2, 2026",
+    "place": "Bengaluru Tech Park, India",
+    "day": "2",
+    "month": "NOV",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+    "description": "Three day bootcamp covering cloud infrastructure, CI/CD and DevOps practices."
+  }
+]
